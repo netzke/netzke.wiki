@@ -2,7 +2,7 @@ h1. What is Netzke?
 
 *Netzke* is a framework facilitating creation of flexible, reusable, modular Ext JS + Rails components ("widgets"), including a diverse set of ready-to-use components implementing common design patterns. 
 
-It’s primary use is for creating desktop-like web-applications, but can also be used to create widgets to be embedded into normal Rails HTML views.
+Netzke is, among other things, perfect for creating desktop-like web-applications. But it can also be used to create widgets which can be easily placed into your Rails views.
 
 Currently the Netzke framework consists of the following gems:
 

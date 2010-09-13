@@ -28,4 +28,4 @@ bq. rake db:create && rake db:migrate
 
 * Link your Ext JS library, e.g.:
 
-bq. cd public && ln -s ~/code/extjs/ext-2.2 extjs
+bq. cd public && ln -s ~/code/extjs/ext-3.0.0 extjs

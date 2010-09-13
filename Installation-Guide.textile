@@ -1,0 +1,14 @@
+h1. Gems
+
+First, you'll need to grab the latest version of netzke-core:
+
+bq. sudo gem install netzke-core
+
+Next grab netzke-basepack, which contains the latest widgets:
+
+bq. sudo gem install netzke-basepack
+
+h1. Netzke on Rails
+
+Sergei has provided some excellent "tutorials on how to integrate Netzke into your Rails application":http://blog.writelesscode.com/.
+A live sample application utilizing the Netzke framework can be found "here":http://netzke-demo.writelesscode.com/.

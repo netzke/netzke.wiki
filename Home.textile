@@ -23,18 +23,12 @@ Netzke-basepack provides a set of fully-featured pre-built widgets, like GridPan
 
 h2. [[Getting Started]]
 
-Just getting started? Start with [[Installation Guide]] and work your way through our [[Tutorials]]. You may also want to review [[Frequently Asked Questions]].
-
-h2. [[Advanced Techniques]]
-
-Want to add some more firepower to your Netzke-powered Rails application? Check out these [[Advanced Techniques]].
+Just getting started? Start with "installation instructions":http://github.com/skozlov/netzke-basepack and work your way through the [[Tutorials]]. You may also want to review [[Frequently Asked Questions]].
 
 h2. [[Getting Involved]]
 
 We want you!
 * [[ToDo]]
-* [[Fork Instructions]] 
-* [[Buglist]] 
 
 h2. Documentation
 

@@ -10,7 +10,8 @@ Want to add some more firepower to your Netzke-powered Rails application? Check 
 
 h2. [[Getting Involved]]
 
-We want you! 
+We want you!
+* [[ToDo]]
 * [[Fork Instructions]] 
 * [[Buglist]] 
 

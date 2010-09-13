@@ -6,3 +6,4 @@ Down is the list of pending things, along with who's currently busy with the iss
 # Publish RDocs
 # Extend TreePanel widget (adding, deleting, moving nodes, etc)
 # Make a prototype of the Ext.Desktop-based Netzke widget
+# Update the Wiki

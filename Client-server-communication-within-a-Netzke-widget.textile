@@ -1,0 +1,73 @@
+Setting client-server communication is very easy and intuitive with Netzke (at least if you're generally acquainted with asynchronous way of calling the server).
+
+h2. Server side
+
+First, at least one API-point should be defined within the widget class, e.g.:
+
+<pre><code>
+  module Netzke
+    class MyWidget < Base
+      api :run_server_run
+    end
+  end
+</code></pre>
+
+This will allow the client side to "directly" call the server side method called "run_server_run", which we can define like this:
+
+<pre><code>
+  module Netzke
+    class MyWidget < Base
+      api :run_server_run
+
+      def run_server_run(params)
+        {}
+      end
+    end
+  end
+</code></pre>
+
+The method `run_server_run` will process the request from the client side, with the arguments passed as hash to `params`. The client side can call this method as simple as this:
+
+<pre><code>
+  this.runServerRun(params);
+</code></pre>
+
+We touch this in more details below, in the "Client side" section.
+
+The server method should return a hash, where the keys will correspond to the client's methods to execute, while the values represent the parameters which should be passed to those methods. E.g.:
+
+<pre><code>
+  {:tell_them => "I obey!"}
+</code></pre>
+
+This assumes that the client side implements the method called <tt>tellThem</tt> which will receive the string "I obey" as argument.
+
+Each Netzke widget, at the client side, implements a special method called "setResult" that will provide for passing its arguments to the callback function (see below). You can add this like this:
+
+<pre><code>
+  {:tell_them => "I obey!", :set_result => "OK"}
+</code></pre>
+
+In this example after the client calls method "runServerRun", the callback function passed to this will receive "OK" as an argument. From the code point of view it looks like calling Ruby methods straight from JavaScript - you don't even care much about asynchronisity.
+
+h2. Client side
+
+So, by defining the API point on the server side, the client side automatically gets the runServerRun method, which can be called like this:
+
+<pre><code>
+  this.runServerRun(argsObject, callbackFunction, scope);
+</code></pre>
+
+About the parameters: argsObject is what the server side will receive as the params argument (as hash). callbackFunction will be called after the server successfully processes the request. scope - the scope in which callbackFunction must be called.
+
+The callbackFunction may receive an argument which will be that same value that the server basses to :set_result key in the resulting hash. In our example it'll look like this:
+
+<pre><code>
+  this.runServerRun({priority:'high'}, function(res){ alert(res); });
+</code></pre>
+
+The result of this call will be a browser alerting "OK".
+
+Besides that, the server expects as to implement the method tellThem, which will be called, too (before the callback function is called);
+
+For an extended tutorial on this topic, along with live demo, please, see the following blog post: http://blog.writelesscode.com/blog/2009/09/24/building-rails-extjs-reusable-components-with-netzke-part-3/

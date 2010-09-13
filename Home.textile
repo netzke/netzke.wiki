@@ -5,6 +5,7 @@ Netzke is a framework that facilitates creation of reusable, extendable and high
 Currently the Netzke framework consists of 2 ruby gems/Rails plugins: "netzke-core":http://github.com/skozlov/netzke-core and "netzke-basepack":http://github.com/skozlov/netzke-basepack. 
 
 h3. netzke-core
+
 Netzke-core is the core of the Netzke framework, providing the mechanisms for:
 * using Ruby to create widgets (uniformly embed JavaScript into the Ruby methods when needed)
 * dynamic generation of ExtJS classes
@@ -15,6 +16,7 @@ Netzke-core is the core of the Netzke framework, providing the mechanisms for:
 * ActiveView helpers for embedding widgets into Rails' views
 
 h3. netzke-basepack
+
 Netzke-basepack, in its turn, provides a set of fully-featured pre-built widgets, like GridPanel ("demo":http://netzke-demo.writelesscode.com/grid_panel/demo), FormPanel, Tab/AccordionPanel, BasicApp ("Viewport-based top-level widget":http://netzke-demo.writelesscode.com/basic_app/intro), etc
 
 h2. [[Getting Started]]

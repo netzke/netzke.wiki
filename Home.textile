@@ -2,7 +2,7 @@ h1. Welcome to NetzkeWiki.
 
 h2. [[Getting Started]]
 
-Just getting started? Start with [[Installation Guide]] and work your way through our [[Tutorials]].
+Just getting started? Start with [[Installation Guide]] and work your way through our [[Tutorials]]. You may also want to review [[Frequently Asked Questions]].
 
 h2. [[Advanced Techniques]]
 

@@ -1,0 +1,8 @@
+Down is the list of pending things, along with who's currently busy with the issue
+
+# Provide Ext 3.0 compatibility -- skozlov
+## Get the GridFilters back - "after Nov 15":http://www.extjs.com/forum/showthread.php?t=76185
+## Get the StatusBar back - after the 3.1 release
+# Publish RDocs
+# Extend TreePanel widget (adding, deleting, moving nodes, etc)
+# Make a prototype of the Ext.Desktop-based Netzke widget

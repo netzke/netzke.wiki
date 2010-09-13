@@ -10,3 +10,5 @@ Currently the Netzke framework consists of the following gems:
 * "netzke-basepack":github.com/skozlov/netzke-basepack/tree/master 
 
 In the near future a gem called ‘netzke’ will be released, serving as a meta gem and either containing core and basepack or having the two mentioned above as dependencies. 
+
+*Interested?* Check out the [[Installation Guide]] to start using Netzke today.

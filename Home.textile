@@ -1,4 +1,4 @@
-h1. Welcome to NetzkeWiki.
+h1. Welcome to NetzkeWiki
 
 Netzke is a framework that facilitates creation of reusable, extendable and highly-configurable ExtJS + Rails components (widgets), plus a set of ready-to-use components to start with. It’s primarily meant for creating desktop-like web-applications (for example, back-ends), but can also be used to create widgets to be embedded into normal Rails HTML views.
 
@@ -36,4 +36,4 @@ We want you!
 
 h2. Documentation
 
-What's going on under the hood? Browse our [[Full API Documentation]].
+What's going on under the hood? Online RDoc documentation: "netzke-core":http://rdoc.info/projects/skozlov/netzke-core, "netzke-basepack":http://rdoc.info/projects/skozlov/netzke-basepack

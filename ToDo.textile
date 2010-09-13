@@ -1,6 +1,6 @@
 Down is the list of pending things, along with who's currently busy with the issue
 
-# Provide Ext 3.0 compatibility -- **skozlov**
+# Provide Rails3 compatibility -- **skozlov**
 # Make a prototype on Selenium-based testing of widgets
 # Extend TreePanel widget (adding, deleting, moving nodes, etc)
 # Make a prototype of the Ext.Desktop-based Netzke widget

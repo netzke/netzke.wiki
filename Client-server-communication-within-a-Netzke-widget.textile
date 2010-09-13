@@ -70,4 +70,4 @@ The result of this call will be a browser alerting "OK".
 
 Besides that, the server expects as to implement the method tellThem, which will be called, too (before the callback function is called);
 
-For an extended tutorial on this topic, along with live demo, please, see the following blog post: http://blog.writelesscode.com/blog/2009/09/24/building-rails-extjs-reusable-components-with-netzke-part-3/
+For an extended tutorial on this topic, along with live demo, please, see "this blog post":http://blog.writelesscode.com/blog/2009/09/24/building-rails-extjs-reusable-components-with-netzke-part-3/

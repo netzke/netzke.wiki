@@ -1,8 +1,8 @@
-h2. The Basics
+h3. The Basics
 * [[Introduction]]
+* [[Adding custom actions]]
 
-h2. Developing components
-
+h3. Developing components
 * [[Details on building and extending components]]
 
 h3. Tutorials

@@ -1,5 +1,9 @@
-h3. The Basics
+h2. The Basics
 * [[Introduction]]
+
+h2. Developing components
+
+* [[Details on building and extending components]]
 
 h3. Tutorials
 * [[Building a composite component]]

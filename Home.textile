@@ -1,35 +1,7 @@
-h1. Welcome to Netzke Wiki
+Netzke is a framework that greatly facilitates creation of Sencha Ext JS / Touch and Ruby-on-Rails applications, using component-oriented approach. Components give you the following amazingly powerful features:
 
-Netzke is a framework that facilitates creation of reusable, extendable and highly configurable ExtJS + Rails components ("widgets"), plus a set of ready-to-use components to start with. It’s primarily meant for creating desktop-like web-applications (for example, back-ends), but can as easily be used to create Ext-powered widgets to be embedded into normal Rails views.
+* Reusability. Write a component once, and use it throughout your application easily, or share it between applications.
+* Composability. Build new components by combining existing components.
+* Extensibility. Components are Ruby classes, and can be easily extended using object-oriented approach.
 
-Currently the framework consists of 2 ruby gems/Rails plugins: 
-* "netzke-core":http://github.com/skozlov/netzke-core 
-* "netzke-basepack":http://github.com/skozlov/netzke-basepack
-
-h3. netzke-core
-
-Netzke-core is the core of the Netzke framework, providing the means for:
-* using Ruby to create widgets (uniformly embed JavaScript into the Ruby methods when needed)
-* dynamic generation of Ext classes
-* seamless widget's inheritance: easily extend existing widgets in Ruby, with the result of JavaScript class prototype-based "inheritance" (Ext-style)
-* easy nesting of widgets
-* dynamic loading of widgets: widget's can load each other on-the-fly during the life-time of the application
-* unified client-server configuration ("guide": http://wiki.github.com/skozlov/netzke/client-server-communication-within-a-netzke-widget, and "tutorial":http://blog.writelesscode.com/blog/2009/09/24/building-rails-extjs-reusable-components-with-netzke-part-3/)
-* ActiveView helpers for embedding widgets into Rails' views
-
-h3. netzke-basepack
-
-Netzke-basepack provides a set of fully-featured pre-built widgets, like GridPanel ("demo":http://netzke-demo.writelesscode.com/grid_panel/demo), FormPanel, Tab/AccordionPanel, BasicApp ("Viewport-based top-level widget":http://netzke-demo.writelesscode.com/basic_app/intro), etc
-
-h2. [[Getting Started]]
-
-Just getting started? Start with "installation instructions":http://github.com/skozlov/netzke-basepack and work your way through the [[Tutorials]]. You may also want to review [[Frequently Asked Questions]].
-
-h2. [[Getting Involved]]
-
-We want you!
-* [[ToDo]]
-
-h2. Documentation
-
-What's going on under the hood? Online RDoc documentation: "netzke-core":http://rdoc.info/projects/skozlov/netzke-core, "netzke-basepack":http://rdoc.info/projects/skozlov/netzke-basepack
+Having these features at your disposal, you can build amazingly complex RIA ("Rich Internet Applications") without turning your code into a mess.

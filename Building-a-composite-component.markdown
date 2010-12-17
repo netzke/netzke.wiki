@@ -171,7 +171,7 @@ end
 
 This automatically gives us a dynamically defined method called <tt>selectBoss</tt> in our JavaScript class, which we now can call just like this:
 
-<% coderay(:lang => 'javascript') do %>
+```javascript
 this.selectBoss({param1:10, param2:20, ...})
 ```
 
@@ -255,7 +255,7 @@ Done like this, it will return all the same unfiltered clerks as before. Now let
 
 And at the same time let's reorganize our code slightly, extracting the clerks grid configuration out of the <tt>config</tt> call into a child component declaration, using the <tt>component</tt> call:
 
-<% coderay do %>
+```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
   config  :header => false,
           :items => [

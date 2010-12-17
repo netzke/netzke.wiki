@@ -1,7 +1,2 @@
-Netzke is a framework that greatly facilitates creation of Sencha Ext JS / Touch and Ruby-on-Rails applications, using component-oriented approach. Components give you the following amazingly powerful features:
-
-* Reusability. Write a component once, and use it throughout your application easily, or share it between applications.
-* Composability. Build new components by combining existing components.
-* Extensibility. Components are Ruby classes, and can be easily extended using object-oriented approach.
-
-Having these features at your disposal, you can build amazingly complex RIA ("Rich Internet Applications") without turning your code into a mess.
+### The Basics
+* [[Introduction]]

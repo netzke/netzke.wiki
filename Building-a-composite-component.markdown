@@ -23,17 +23,20 @@ Let's specify the regions as empty panels - just to see if we like the layout of
 
 ```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
-  config :items => [{
-    :region => :center
-  },{
-    :region => :east,
-    :width => 240,
-    :split => true
-  },{
-    :region => :south,
-    :height => 150,
-    :split => true
-  }]
+  def configuration
+    super.merge(
+      :items => [{
+        :region => :center
+      },{
+        :region => :east,
+        :width => 240,
+        :split => true
+      },{
+        :region => :south,
+        :height => 150,
+        :split => true
+      }]
+    )
 end
 ```
 
@@ -45,21 +48,24 @@ Doesn't look too bad, but let's add headers to the nested panels and remove the 
 
 ```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
-  config  :header => false,
-          :items => [{
-              :region => :center,
-              :title => "Bosses"
-            },{
-              :region => :east,
-              :title => "Info",
-              :width => 240,
-              :split => true
-            },{
-              :region => :south,
-              :title => "Clerks",
-              :height => 150,
-              :split => true
-          }]
+  def configuration
+    super.merge(
+      :header => false,
+      :items => [{
+          :region => :center,
+          :title => "Bosses"
+        },{
+          :region => :east,
+          :title => "Info",
+          :width => 240,
+          :split => true
+        },{
+          :region => :south,
+          :title => "Clerks",
+          :height => 150,
+          :split => true
+      }]
+    )
 end
 ```
 
@@ -70,29 +76,32 @@ Now that we like the layout of our future component, let's introduce 2 GridPanel
 
 ```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
-  config  :header => false,
-          :items => [{
-              :name => "bosses",
-              :class_name => "Netzke::Basepack::GridPanel",
-              :model => "Boss",
-              :region => :center,
-              :title => "Bosses"
-            },{
-              :name => "info",
-              :class_name => "Netzke::Basepack::Panel",
-              :region => :east,
-              :title => "Info",
-              :width => 240,
-              :split => true
-            },{
-              :name => "clerks",
-              :class_name => "Netzke::Basepack::GridPanel",
-              :model => "Clerk",
-              :region => :south,
-              :title => "Clerks",
-              :height => 150,
-              :split => true
-          }]
+  def configuration
+    super.merge(
+      :header => false,
+      :items => [{
+          :name => "bosses",
+          :class_name => "Netzke::Basepack::GridPanel",
+          :model => "Boss",
+          :region => :center,
+          :title => "Bosses"
+        },{
+          :name => "info",
+          :class_name => "Netzke::Basepack::Panel",
+          :region => :east,
+          :title => "Info",
+          :width => 240,
+          :split => true
+        },{
+          :name => "clerks",
+          :class_name => "Netzke::Basepack::GridPanel",
+          :model => "Clerk",
+          :region => :south,
+          :title => "Clerks",
+          :height => 150,
+          :split => true
+      }]
+    )
 end
 ```
 
@@ -107,29 +116,32 @@ Along with the Ext guidelines, we'll set the row click event on the bosses grid 
 
 ```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
-  config  :header => false,
-          :items => [{
-              :name => "bosses",
-              :class_name => "Netzke::Basepack::GridPanel",
-              :region => :center,
-              :title => "Bosses",
-              :model => "Boss"
-            },{
-              :name => "info",
-              :class_name => "Netzke::Basepack::Panel",
-              :region => :east,
-              :title => "Info",
-              :width => 240,
-              :split => true
-            },{
-              :name => "clerks",
-              :class_name => "Netzke::Basepack::GridPanel",
-              :model => "Clerk",
-              :region => :south,
-              :title => "Clerks",
-              :height => 150,
-              :split => true
-          }]
+  def configuration
+    super.merge(
+      :header => false,
+      :items => [{
+          :name => "bosses",
+          :class_name => "Netzke::Basepack::GridPanel",
+          :region => :center,
+          :title => "Bosses",
+          :model => "Boss"
+        },{
+          :name => "info",
+          :class_name => "Netzke::Basepack::Panel",
+          :region => :east,
+          :title => "Info",
+          :width => 240,
+          :split => true
+        },{
+          :name => "clerks",
+          :class_name => "Netzke::Basepack::GridPanel",
+          :model => "Clerk",
+          :region => :south,
+          :title => "Clerks",
+          :height => 150,
+          :split => true
+      }]
+    )
 
   # Overriding initComponent
   js_method :init_component, <<-JS
@@ -257,28 +269,31 @@ And at the same time let's reorganize our code slightly, extracting the clerks g
 
 ```ruby
 class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
-  config  :header => false,
-          :items => [
-            {
-              :region => :center,
-              :title => "Bosses",
-              :name => "bosses",
-              :class_name => "Netzke::Basepack::GridPanel",
-              :model => "Boss"
-            },{
-              :region => :east,
-              :title => "Info",
-              :name => "info",
-              :width => 240,
-              :split => true
-            },
-            :clerks.component(
-              :region => :south,
-              :title => "Clerks",
-              :height => 150,
-              :split => true
-            )
-          ]
+  def configuration
+    super.merge(
+      :header => false,
+      :items => [
+        {
+          :region => :center,
+          :title => "Bosses",
+          :name => "bosses",
+          :class_name => "Netzke::Basepack::GridPanel",
+          :model => "Boss"
+        },{
+          :region => :east,
+          :title => "Info",
+          :name => "info",
+          :width => 240,
+          :split => true
+        },
+        :clerks.component(
+          :region => :south,
+          :title => "Clerks",
+          :height => 150,
+          :split => true
+        )
+      ]
+    )
 
   component :clerks do
     {
@@ -336,6 +351,6 @@ end
 ```
 
 ## Conclusion
-This concludes the tutorial. Please, leave your remarks, questions or suggestions in the comments, or post them straight to the [Netzke Google Groups](http://groups.google.com/group/netzke).
+This concludes the tutorial. Please, edit this page if you notice any mistakes or simply want to leave a comment. Post your questions on the [Netzke Google Groups](http://groups.google.com/group/netzke).
 
 ![Final result](images/2010-10-27-4.jpg)

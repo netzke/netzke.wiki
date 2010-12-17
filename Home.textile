@@ -1,5 +1,5 @@
 h3. The Basics
-[[Introduction]]
+* [[Introduction]]
 
 h3. Tutorials
-[[Building complex components]]
+* [[Composite components, part 1]]

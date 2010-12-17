@@ -2,4 +2,4 @@ h3. The Basics
 * [[Introduction]]
 
 h3. Tutorials
-* [[Composite components, part 1]]
+* [[Building a composite component]]

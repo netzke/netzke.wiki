@@ -351,6 +351,11 @@ end
 ```
 
 ## Conclusion
-This concludes the tutorial. Please, edit this page if you notice any mistakes or simply want to leave a comment. Post your questions on the [Netzke Google Groups](http://groups.google.com/group/netzke).
+This concludes the tutorial. Please, leave your remarks, questions or suggestions in the comments, or post them straight on the [Netzke Google Groups](http://groups.google.com/group/netzke).
 
 ![Final result](images/2010-10-27-4.jpg)
+
+>Please, help me improve the quality of this tutorial and keep it up-to-date by editing this page.
+
+### Comments
+>Leave your comments here by editing this document.

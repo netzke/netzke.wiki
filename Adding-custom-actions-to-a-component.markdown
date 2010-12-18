@@ -95,4 +95,11 @@ end
 ```
 
 ## Conclusion
-This concludes the tutorial. Hopefully, you have learnt how to create and implement custom actions in a Netzke component, and how to dynamically change the action's state. Please, leave your remarks, questions or suggestions in the comments, or post them straight on the [Netzke Google Groups](http://groups.google.com/group/netzke).
+This concludes the tutorial. Hopefully, you have learnt how to create and implement custom actions in a Netzke component, and how to dynamically change the action's state.
+
+Please, leave your remarks, questions or suggestions in the comments, or post them straight on the [Netzke Google Groups](http://groups.google.com/group/netzke).
+
+>Please, help me improve the quality of this tutorial and keep it up-to-date by editing this page.
+
+### Comments
+>Leave your comments here by editing this document.

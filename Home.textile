@@ -12,3 +12,7 @@ h3. Tutorials
 
 h3. Sencha Touch
 * [[Hello World! component|https://github.com/skozlov/netzke/wiki/Hello-world-touch]]
+
+h3. Automatic testing
+* [[Testing Netzke Core]]
+* [[Testing Netzke Basepack]]

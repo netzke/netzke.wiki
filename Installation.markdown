@@ -1,10 +1,10 @@
-=== Requirements:
+### Requirements:
 
 * Ruby >= 1.9.2 (1.8.7 may work, too)
 * Rails >= 3.0.0
 * Ext >= 3.3.0
 
-=== Installation
+### Installation
 
 For the latest ("edge") stuff, instruct the bundler to get the gem straight from github:
 

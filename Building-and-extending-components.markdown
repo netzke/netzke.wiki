@@ -12,9 +12,9 @@ Below is the list of DSL methods used for defining a component. For details on e
 * `js_mixin` - external class methods and properties (from a .js file)
 * `js_include` - external dependencies
 
-### `action`
+### <tt>action</tt>
 
-Use this class method to specify actions that get mapped to clickable elements such as menu items or buttons (more on actions: http://dev.sencha.com/deploy/dev/docs/?class=Ext.Action). For example:
+Use the `action` class method to specify actions that get mapped to clickable elements such as menu items or buttons (more on actions: http://dev.sencha.com/deploy/dev/docs/?class=Ext.Action). For example:
 
 ```ruby
 action :open_window, :text => "Show window", :icon => :window, :disabled => true, :handler => :some_method

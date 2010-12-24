@@ -7,7 +7,7 @@ class CustomActionGrid < GridPanel
 end
 ```
 
-## What Ext.Action is
+## What is Ext.Action
 Let's take a moment to understand what Ext.Action actually is. Here's an excerpt from the Sencha Ext JS [documentation](http://dev.sencha.com/deploy/dev/docs/):
 
 >An Action is a piece of reusable functionality that can be abstracted out of any particular component so that it can be usefully shared among multiple components. Actions let you share handlers, configuration options and UI updates across any components that support the Action interface (primarily Ext.Toolbar, Ext.Button and Ext.menu.Menu components).

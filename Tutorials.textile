@@ -1,1 +1,0 @@
-At "writelesscode":http://www.writelesscode.com, several tutorials on integrating Netzke into your Rails application are provided.

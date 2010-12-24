@@ -1,1 +1,0 @@
-See the "README":http://github.com/skozlov/netzke-basepack for netzke-basepack.

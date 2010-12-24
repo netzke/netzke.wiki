@@ -1,10 +1,10 @@
 In this tutorial we will build (from scratch) a composite component that will nest 2 grids (linked by a one-to-many relationship) and a form that will display some details about the record that is selected in one of the grids. I will show how easy it is to update all nested components within a single client-server roundtrip, using an approach which gives the developer a great level of freedom in building complex components. Live demo for this tutorial can be found [here](http://demo.netzke.org/basic_app#bossesAndClerksExt), while the code can be found in the [netzke-demo](http://github.com/skozlov/netzke-demo) project (the rails3 branch) on GitHub.
 
-> Writing this tutorial, I was using: Rails 3.0.1, netzke-core 0.6.2, netzke-basepack 0.6.1, Ruby 1.9.2, Ext 3.3.0. Live demo mentioned before still uses Rails 2.3, Ruby 1.8.7 and older versions of Netzke.
+*For this tutorial, I was using: Rails 3.0.1, netzke-core 0.6.2, netzke-basepack 0.6.1, Ruby 1.9.2, Ext 3.3.0. Live demo mentioned before still uses Rails 2.3, Ruby 1.8.7 and older versions of Netzke.*
 
 We will do our work in the context of the [netzke-demo](http://github.com/skozlov/netzke-demo) application, where we already have two models related to each other via one-to-many relationship: Boss and Clerk. The demo already has the "Bosses and clerks" menu that is demonstrating the result of our previous tutorial - a composite component that glues 2 GridPanels together, in the sense that the clerks grid provides interface to edit the clerks working under a specific boss. It was done by means that, on clicking a boss, the clerks grid panel was reconfigured in the browser and forced to reload data with modified filters. This way the logic of filtering the clerks was applied _at the client side_, which is limiting by itself (and also may be insecure). Another limitation of this approach is discussed in the next paragraph. In this tutorial I'll show how the same functionality - and quite a bit more - can be achieved with Netzke v0.5.0 release in a much more flexible way, where the component logic is moved onto the server side.
 
-> What also makes this tutorial different from the part 2 is that I'm not going to make this component generic, rather giving an example of designing a component specific to the application. It will significantly simplify the tutorial and keep it focused without compromising it being educative.
+*What also makes this tutorial different from the part 2 is that I'm not going to make this component generic, rather giving an example of designing a component specific to the application. It will significantly simplify the tutorial and keep it focused without compromising it being educative.*
 
 So, clicking a boss in one grid triggers another grid to reload the clerks. But what if we need more - say, another panel that shows some information (say, in plain HTML) about the selected boss? We could create a Panel-based component that would do just that: given a boss id, it would update itself with the data from the server, the same way as the clerk grid does. This may sound fine, but it would cost an extra request to the server, because the components simply don't know anything about each other, each talking to its server part independently. This way, another panel in our component would introduce yet another request, etc. One more unpleasant consequence of this approach is that the sub-components wouldn't be getting updated simultaneously (each waiting for the response from its own server part), which is pretty confusing from the end user's point of view. And let alone the necessity to write a separate component for a simple task of displaying some HTML.
 
@@ -107,7 +107,7 @@ end
 
 ![Grid panels added](images/2010-10-27-3.jpg)
 
-> The Panel in the "east" region didn't change anything visually, but will provide us with some extra functionality we'll be using later.
+*The Panel in the "east" region didn't change anything visually, but will provide us with some extra functionality we'll be using later.*
 
 We haven't done much _programming_ at this point, as you would probably agree, it rather feels more like _configuring_. And although our grids are fully functional (you can add/edit/remove records, even several at a time, you have Rails' validations, pagination, sorting, etc), there's no relation set up between them. So, let's write some code now.
 
@@ -168,7 +168,7 @@ The <tt>Netzke::Base.js_method</tt> method allows defining public methods of the
 
 The <tt>getChildComponent</tt> method is provided by any Netzke component to access its (instantiated) children.
 
-> By the way, you may appreciate some subtle magic taking place here. We're overriding <tt>initComponent</tt> in JavaScript, right? It means that our generated JavaScript class is inheriting from some other class, but from which? Well, it's the JavaScript class that <tt>Basepack::BorderLayoutPanel</tt> is generating as its own client-side code! Because we're extending our component class from <tt>Basepack::BorderLayoutPanel</tt>, we're getting JavaScript level extension for free.
+*By the way, you may appreciate some subtle magic taking place here. We're overriding <tt>initComponent</tt> in JavaScript, right? It means that our generated JavaScript class is inheriting from some other class, but from which? Well, it's the JavaScript class that <tt>Basepack::BorderLayoutPanel</tt> is generating as its own client-side code! Because we're extending our component class from <tt>Basepack::BorderLayoutPanel</tt>, we're getting JavaScript level extension for free.*
 
 Now, here we're approaching the key moment. What is going to happen next, is that the event handler will send the selected boss's id to the server side, which will be in full control of how to react on that. It will command the client side to update the data in the second grid, as well as the HTML in the "east" panel, and even change some other little things - all in one roundtrip!
 
@@ -222,7 +222,7 @@ endpoint :select_boss do |params|
 end
 ```
 
->What comes into <tt>new_data</tt> I'm explaining below
+*What comes into <tt>new_data</tt> I'm explaining below.*
 
 The <tt>:clerks</tt> key in this hash defines the scope of the call - e.g. the child component's name to which this call is addressed. Then there comes a hash where the keys define the methods, and the values - the parameters that should be passed to them. Thus, multiple methods can be called, for example:
 
@@ -251,8 +251,11 @@ end
 
 I hope, you're getting the idea by now. In one round-trip request to the server we are able to do _anything_ that we could do right from JavaScript side, with a big difference that _what has to be done is determined by the server_.
 
-> If no scope is specified, the calling component itself is the target (similarly to "self" in Ruby, or "this" in JavaScript), e.g.:
-    { :set_title => "New title for ourselves!" }
+*If no scope is specified, the calling component itself is the target (similarly to "self" in Ruby, or "this" in JavaScript), e.g.:*
+
+```ruby
+{ :set_title => "New title for ourselves!" }
+```    
 
 ## Getting the clerks grid data
 
@@ -355,7 +358,7 @@ This concludes the tutorial. Please, leave your remarks, questions or suggestion
 
 ![Final result](images/2010-10-27-4.jpg)
 
->Please, help me improve the quality of this tutorial and keep it up-to-date by editing this page.
+*Please, help me improve the quality of this tutorial and keep it up-to-date by editing this page.*
 
 ## Comments
->Leave your comments here by editing this document.
+*Leave your comments here by editing this document.*

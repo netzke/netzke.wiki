@@ -1,6 +1,6 @@
 h3. The Basics
 * [[Introduction]]
-* [[Hello world! (Ext JS)]]
+* [[Hello World!|https://github.com/skozlov/netzke/wiki/Hello-world-extjs]]
 
 h3. Developing components
 * [[Building and extending components]]
@@ -10,4 +10,4 @@ h3. Tutorials
 * [[Building a composite component]]
 
 h3. Sencha Touch
-* [[Hello world! (Touch)]]
+* [[Hello World!|https://github.com/skozlov/netzke/wiki/Hello-world-touch]]

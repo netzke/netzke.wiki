@@ -1,6 +1,6 @@
-Let's create a simple "Hello world!" component and embed it into a Rails' view. It'll be an Ext.Panel-based component with a button that triggers a client-server communication.
+Let's create a simple "Hello world!" component and embed it into a Rails' view. It'll be an `Ext.Panel`-based component with a button that triggers client-server communication.
 
-Create YOUR_APP/app/components/hello_world_component.rb, and put in the following content:
+Create `YOUR_APP/app/components/hello_world_component.rb`, and put in the following content:
 
 ```ruby
 class HelloWorldComponent < Netzke::Base
@@ -36,7 +36,7 @@ class HelloWorldComponent < Netzke::Base
 end
 ```
 
-=== Embedding components into Rails views
+### Embedding the component into Rails views
 
 To embed a Netzke component into your Rails view do the following:
 

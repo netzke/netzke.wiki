@@ -20,4 +20,4 @@ Sencha Touch files are assumed to be in public/sencha-touch:
 
     ln -s ~/code/sencha/sencha-touch-1.0.1 public/sencha-touch
 
-As the result, make sure that the location of the license.txt file is exactly public/extjs/license.txt or public/sencha-touch/license.txt respectively.
+As the result, make sure that the location of the license.txt file is exactly `public/extjs/license.txt` or `public/sencha-touch/license.txt` respectively.

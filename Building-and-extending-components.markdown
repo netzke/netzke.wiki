@@ -4,7 +4,7 @@ This page describes API for defining and extending Netzke components. It's espec
 
 Each component operates on both client and server side. At the server side it's represented by a Ruby class, at the client side it's represented by a corresponding JavaScript class (extending one of the Ext JS classes, or, in case of extending an existing _Netzke_ component, that component's JavaScript class). This section describes what it takes to specify the client side of a component.
 
-Below is the list of DSL methods used for defining a component. For details on each method refer to http://api.netzke.org/core/Netzke/Javascript/ClassMethods.html
+Below is the list of DSL methods used for defining the JavaScript class of a component. For details on each method refer to the corresponding [API](http://api.netzke.org/core/Netzke/Javascript/ClassMethods.html).
 
 * `js_base_class` - base JS class for the component
 * `js_properties`, `js_property` - default class properties
@@ -14,7 +14,7 @@ Below is the list of DSL methods used for defining a component. For details on e
 
 ### <tt>action</tt>
 
-Use the `action` class method to specify actions that get mapped to clickable elements such as menu items or buttons (more on actions: http://dev.sencha.com/deploy/dev/docs/?class=Ext.Action). For example:
+Use the `action` class method to specify actions that get mapped to clickable elements such as menu items or buttons (more on actions in the [Ext JS docs](http://dev.sencha.com/deploy/dev/docs/?class=Ext.Action)). For example:
 
 ```ruby
 action :open_window, :text => "Show window", :icon => :window, :disabled => true, :handler => :some_method
@@ -93,7 +93,7 @@ end
 
 A component can aggregate other components, thus becoming a "composite".
 
-### `component` (aliased `add_component`)
+### <tt>component</tt> (aliased <tt>add_component</tt>)
 
 Use this class method to add a child component. In the simplest for it accepts the name of the component and a hash:
 

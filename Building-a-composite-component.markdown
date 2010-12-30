@@ -37,6 +37,7 @@ class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
         :split => true
       }]
     )
+  end
 end
 ```
 
@@ -66,6 +67,7 @@ class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
           :split => true
       }]
     )
+  end
 end
 ```
 
@@ -102,6 +104,7 @@ class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
           :split => true
       }]
     )
+  end
 end
 ```
 
@@ -142,6 +145,7 @@ class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
           :split => true
       }]
     )
+  end
 
   # Overriding initComponent
   js_method :init_component, <<-JS
@@ -297,6 +301,7 @@ class BossesAndClerks < Netzke::Basepack::BorderLayoutPanel
         )
       ]
     )
+  end
 
   component :clerks do
     {

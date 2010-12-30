@@ -1,0 +1,1 @@
+The test applications that are bundled with [netzke-core](https://github.com/skozlov/netzke-core/tree/master/test/rails_app) and [netzke-basepack](https://github.com/skozlov/netzke-basepack/tree/master/test/rails_app), are a good source of many sample components that reflect different aspects of the framework.

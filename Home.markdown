@@ -14,4 +14,5 @@
 
 ### Misc
 * [[FAQ]]
+* [[Test apps as source of examples]]
 * [[Feature requests]]

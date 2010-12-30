@@ -1,6 +1,7 @@
 ### The Basics
 * [[Introduction]]
 * [Hello World! component](https://github.com/skozlov/netzke-core/wiki/Hello-world-extjs)
+* [[Test apps as source of examples]]
 
 ### Guides
 * [[Building and extending components]]
@@ -14,5 +15,4 @@
 
 ### Misc
 * [[FAQ]]
-* [[Test apps as source of examples]]
 * [[Feature requests]]

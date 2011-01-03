@@ -13,7 +13,7 @@ If the defaults is not what you want, then specify a different association attri
 netzke :some_clerks,
   :class_name => "GridPanel",
   :model => "Clerk",
-  :columns => [:id, :first_name, :boss__last_name]
+  :columns => [:first_name, :boss__last_name]
 ```
 
 Note the last column we're specifying: Netzke grid will recognize it as an association column and make it a combobox column, listing bosses by `first_name` in the drop-down list. You may choose for any other attribute from the Boss model, e.g.: `boss__first_name`, `boss__salary`, etc. There are 2 things to keep in mind here:
@@ -23,7 +23,7 @@ Note the last column we're specifying: Netzke grid will recognize it as an assoc
 
 ## Scoping out association options
 
-Sometimes we don't want to list all the bosses in the drop-down list. In this case you may specify one or more scopes for the association column. However, for this purpose we'd need to extend the Basepack::GridPanel component, which is generally a good practice to do, when you want to customize a grid to display a specific model:
+Sometimes we don't want to list all the bosses in the drop-down list. In this case you may specify one or more scopes for the association column. However, for this purpose we'd need to extend the `Basepack::GridPanel` component, *which is generally a good practice to do when you want to customize a grid to display a specific model*:
 
 ```ruby
 class ClerkGrid < Netzke::Basepack::GridPanel
@@ -42,7 +42,7 @@ class ClerkGrid < Netzke::Basepack::GridPanel
 end
 ```
 
-The `scope` option for the `boss__last_name` column accepts parameters understood by the `where` method. If this is not enough, we can specify a lambda, which receives - and is expected to return - an `ActiveRecord::Relation`:
+The `scope` option for the `boss__last_name` column accepts parameters understood by the `ActiveRecord#where` method. If this is not enough, we can specify a lambda, which receives - and is expected to return - an `ActiveRecord::Relation`:
 
 ```ruby
 :scope => lambda {|r| r.recent.where(:salary.gt => 95000) }

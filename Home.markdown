@@ -9,6 +9,7 @@
 ### Tutorials
 * [[Adding custom actions to a component]]
 * [[Building a composite component]]
+* [[One-to-many associations]]
 
 ### Sencha Touch
 * [Hello World! component](https://github.com/skozlov/netzke-core/wiki/Hello-world-touch)

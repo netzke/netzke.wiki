@@ -23,7 +23,7 @@ Note the last column we're specifying: Netzke grid will recognize it as an assoc
 
 ## Scoping out association options
 
-Sometimes we don't want to list all the bosses in the drop-down list. In this case you may specify one or more scopes for the association column. However, for this purpose we'd need to extend the `Basepack::GridPanel` component, *which is generally a good practice to do when you want to customize a grid to display a specific model*:
+Sometimes we don't want to list all the bosses in the drop-down list. In this case you may specify one or more scopes for the association column. However, for this purpose we'd need to extend the `Basepack::GridPanel` component, *which is generally a good practice to do when you want to customize the GridPanel to display a specific model*:
 
 ```ruby
 class ClerkGrid < Netzke::Basepack::GridPanel

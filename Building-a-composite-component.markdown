@@ -255,11 +255,11 @@ end
 
 I hope, you're getting the idea by now. In one round-trip request to the server we are able to do _anything_ that we could do right from JavaScript side, with a big difference that _what has to be done is determined by the server_.
 
-*If no scope is specified, the calling component itself is the target (similarly to "self" in Ruby, or "this" in JavaScript), e.g.:*
+If no scope is specified, the calling component itself is the target (similarly to "self" in Ruby, or "this" in JavaScript), e.g.:
 
 ```ruby
 { :set_title => "New title for ourselves!" }
-```    
+```
 
 ## Getting the clerks grid data
 

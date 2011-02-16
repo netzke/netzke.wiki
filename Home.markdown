@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [Hello World! component](https://github.com/skozlov/netzke-core/wiki/Hello-world-extjs)
 * [[Test apps as source of examples]]
+* [Netzke Basepack wiki](https://github.com/skozlov/netzke-basepack/wiki)
 
 ### Guides
 * [[Building and extending components]]

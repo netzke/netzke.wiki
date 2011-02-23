@@ -12,7 +12,7 @@ Below is the list of DSL methods used for defining the JavaScript class of a com
 * `js_mixin` - external class methods and properties (from a .js file)
 * `js_include` - external dependencies
 
-### <tt>action</tt>
+### Defining actions
 
 Use the `action` class method to specify actions that get mapped to clickable elements such as menu items or buttons (more on actions in the [Ext JS docs](http://dev.sencha.com/deploy/dev/docs/?class=Ext.Action)). For example:
 
@@ -93,15 +93,23 @@ end
 
 A component can aggregate other components, thus becoming a "composite".
 
-### <tt>component</tt> (aliased <tt>add_component</tt>)
+### Defining child components
 
-Use this class method to add a child component. In the simplest for it accepts the name of the component and a hash:
+Use the `component` class method (aliased `add_component`) to declare a child component. In the simplest form it accepts the name of the component and a configuration hash:
 
 ```ruby
 component :clerks_grid, :class_name => "Basepack::GridPanel", :model => "Grid"
 ```
 
-If you want to override a component defined in the superclass, override the "{component name}_component" method. It should return a hash. For example:
+If you want a component to be configured on the instance level (e.g. you need access to the instance methods), pass it a block:
+
+```ruby
+component :some_form do
+  { :class_name => "Basepack::FormPanel", :model => config[:model] }
+end
+```
+
+If you want to override a component defined in the superclass, override the "{component name}_component" method. It should return the configuration hash. For example:
 
 ```ruby
 def clerks_grid_component

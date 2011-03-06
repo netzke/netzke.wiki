@@ -62,7 +62,7 @@ this.doSomething(argsObject, callbackFunction, scope);
 * `callbackFunction`, when provided, will be called after the server successfully processes the request
 * `scope` is the scope in which `callbackFunction` will be called
 
-The callback function may receive an argument which will set to the value that the server passes to the special `set_result` key in the resulting hash:
+The callback function may receive an argument which will be set to the value that the server passes to the special `set_result` key in the resulting hash:
 
 ```ruby
 endpoint :do_something do |params|

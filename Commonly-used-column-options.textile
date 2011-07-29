@@ -1,0 +1,4 @@
+|_. Option |_. Description |_. Example |
+| :flex   | This will make the current column expand in width to fill out the table to the parent container| :flex => 1 |
+| :text | Specify the label for the column if different from the name. This applies to both the grid and form| :name => :sales_channel__name, :text => "Channel"}|
+| :renderer | Specify the [[Field Renderer]] for this column | :renderer =>  'Ext.util.Format.usMoney'} |

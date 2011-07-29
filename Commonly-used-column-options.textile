@@ -1,4 +1,4 @@
-|_. Option |_. Description |_. Example |
-| :flex   | This will make the current column expand in width to fill out the table to the parent container| {:name => :description, :label => "Description of Item",  :flex => 1} |
-| :text | Specify the label for the column if different from the name. This applies to both the grid and form| {:name => :sales_channel__name, :text => "Channel"}|
-| :renderer | Specify the [[Field Renderer]] for this column | {:name => :amount, :renderer =>  'Ext.util.Format.usMoney'} |
+|_. Option |_. Description |_. Example |_. ExtJS Version|
+| :flex   | This will make the current column expand in width to fill out the table to the parent container| {:name => :description, :label => "Description of Item",  :flex => 1} | 4.X|
+| :text | Specify the label for the column if different from the name. This applies to both the grid and form| {:name => :sales_channel__name, :text => "Channel"}| 4.X|
+| :renderer | Specify the [[Field Renderer]] for this column | {:name => :amount, :renderer =>  'Ext.util.Format.usMoney'} | 3.X, 4.X (note the renderers may be different |

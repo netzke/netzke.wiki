@@ -7,6 +7,7 @@
 ### Guides
 * [[Building and extending components]]
 * [[Commonly Used Column Options]]
+
 ### Tutorials
 * [[Adding custom actions to a component]]
 * [[Building a composite component]]

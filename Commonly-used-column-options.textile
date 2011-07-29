@@ -3,9 +3,7 @@
 | :text | Specify the label for the column if different from the name. This applies to both the grid and form| {:name => :sales_channel__name, :text => "Channel"}| 4.X|
 | :label | Same as :text?  | {:name => :sales_channel__name, :label => "Channel"}| 4.X|
 | :header | Same as :text but for ExtJS 3.X | {:name => :sales_channel__name, :header => "Channel"}| 3.X|
-
 | :renderer | Specify the [[Field Renderer]] for this column | {:name => :amount, :renderer =>  'Ext.util.Format.usMoney'}
-
 {:name => :salary, :read_only => true, :label => "$", :renderer => 'usMoney'},
  | 3.X, 4.X (note the renderers may be different |
 | :scope | Specifies a scope for the lookup combo box. If specified as an attribute for the grid itself specifies a scope for the entire record. 

@@ -7,5 +7,4 @@
 {:name => :salary, :read_only => true, :label => "$", :renderer => 'usMoney'},
  | 3.X, 4.X (note the renderers may be different |
 | :scope | Specifies a scope for the lookup combo box. If specified as an attribute for the grid itself specifies a scope for the entire record. 
-
 If the scope is a symbol it will be presumed to be a model scope, if it's a string or a hash it will be passed directly on to the model as a .where() call.| This will create a combobox using the model.name which will only contain the models which satisfy the Model.not_null scope {:name=> :model__name,:label => "Model", :scope => :not_null }| 3.X, 4.X|

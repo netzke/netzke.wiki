@@ -1,7 +1,9 @@
+_This guide assumes the extjs4 branch of Netzke Core_
+
 Let's say our component has a child component declared like this:
 
 ```ruby
-component :simple_component, :title => "Simple Component", :class_name => "MySimpleComponent", :lazy_loading => true
+component :simple_component, :class_name => "MySimpleComponent", :lazy_loading => true
 ```
 
 We can load this component dynamically from the client side of our component by calling the method `loadNetzkeComponent`. It accepts the following configuration options:

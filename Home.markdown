@@ -6,7 +6,8 @@
 
 ### Guides
 * [[Building and extending components]]
-* [[Commonly Used Column Options]]
+* [[Commonly used column options]]
+* [[Dynamic loading of components]]
 
 ### Tutorials
 * [[Adding custom actions to a component]]

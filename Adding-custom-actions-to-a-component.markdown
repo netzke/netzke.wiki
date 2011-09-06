@@ -29,8 +29,8 @@ We may want our action to do something as complex or as simple as we wish. In th
 js_method :on_show_details, <<-JS
   function(){
     var tmpl = new Ext.Template("<b>{0}</b>: {1}<br/>"), html = "";
-
-    Ext.iterate(this.getSelectionModel().getSelected().data, function(key, value){
+    
+    Ext.iterate(this.getSelectionModel().selected.first().data, function(key, value){
       html += tmpl.apply([key.humanize(), value]);
     }, this);
 
@@ -98,4 +98,6 @@ Please, leave your remarks, questions or suggestions in the comments, or post th
 *Please, help me improve the quality of this tutorial and keep it up-to-date by editing this page.*
 
 ## Comments
+*Updated JS code according to Ext4 docs*
+
 *Leave your comments here by editing this document.*

@@ -8,6 +8,7 @@
 * [[Building and extending components]]
 * [[Commonly used column options]]
 * [[Dynamic loading of components]]
+* [[Authentication]]
 
 ### Tutorials
 * [[Adding custom actions to a component]]

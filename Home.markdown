@@ -1,8 +1,7 @@
-### The Basics
-* [[Introduction]]
-* [Hello World! component](https://github.com/nomadcoder/netzke-core/wiki/Hello-world-extjs)
+### Essentials
+* [Netzke Core README](https://github.com/nomadcoder/netzke-core)
 * [[Test apps as source of examples]]
-* [Netzke Basepack wiki](https://github.com/nomadcoder/netzke-basepack/wiki)
+* [Tutorials](http://writelesscode.com)
 
 ### Guides
 * [[Building and extending components]]
@@ -15,9 +14,5 @@
 * [[Building a composite component]]
 * [[One-to-many associations]]
 
-### Sencha Touch
-* [Hello World! component](https://github.com/nomadcoder/netzke-core/wiki/Hello-world-touch)
-
 ### Misc
 * [[FAQ]]
-* [[Feature requests]]

@@ -1,1 +1,0 @@
-Some formatters are provided by Netzke (TODO List them here) but you can specify the common from directly from the [ExtJS4 Display Formats](http://dev.sencha.com/deploy/ext-1.1.1/docs/output/Ext.util.Format.html)
